@@ -13,3 +13,11 @@ path = "src/bin/day1/day1_p1.rs"
 [[bin]]
 name = "day1_p2"
 path = "src/bin/day1/day1_p2.rs"
+
+[[bin]]
+name = "day2_p1"
+path = "src/bin/day2/day2_p1.rs"
+
+[[bin]]
+name = "day2_p2"
+path = "src/bin/day2/day2_p2.rs"
